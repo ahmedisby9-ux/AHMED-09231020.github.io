@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HEISENBERG STORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contact Us</h1>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="Clothing.html">Clothing</a></li>
+      <li><a href="Books.html">Books</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+      </ul>
+  </nav>
+  <section>
+    <h2>We’d love to hear from you!</h2>
+    <p>Please fill out the form below to send us your inquiries or feedback:</p>
+    <form class="contact-form" action="#" method="post" enctype="text/plain"><!--الرابط الذي سنرسل له البيانات \طريقة الارسال -->
+      <table class="contact-table">
+        <tr>
+          <th>Field</th>
+          <th>Input</th>
+        </tr>
+        <tr>
+          <td>Name:</td>
+          <td><input type="text" name="name" required></td><!--لتسمية الحقل عند الارسال\اجباري -->
+        </tr>
+        <tr>
+          <td>Email:</td>
+          <td><input type="email" name="email" required></td>
+        </tr>
+        <tr>
+          <td>Message:</td>
+          <td><textarea name="message" rows="4" required></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" style="text-align: center;"><!--لدمج خليتين\في المنتصف افقبا-->
+            <button type="submit" class="btn">Submit</button><!--زر الارسال-->
+          </td>
+        </tr>
+      </table>
+    </form>
+  </section>
+  <footer>
+    <p>&copy; Thank you for visiting us ❤️‍🩹</p>
+  </footer>
+</body>
+</html>

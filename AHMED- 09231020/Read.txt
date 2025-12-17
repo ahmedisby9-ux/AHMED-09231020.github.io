@@ -1,0 +1,20 @@
+HEISENBERG STORE – Final Project
+
+This project is a multi-page website developed using HTML5 and CSS3 only.
+The website represents an online store that sells men's clothing and books.
+
+Pages included:
+- Home  (index.html)
+- Clothing 
+- Books 
+- Contact 
+
+Features:
+- Semantic HTML5 structure (header, nav, section, article, footer)
+- External CSS file for styling
+- Images, video, tables, lists, and forms included
+- Responsive and clean design
+
+No JavaScript was used as per project requirements.
+
+//If you don't like my project, at least appreciate my effort.🫡❤️//
